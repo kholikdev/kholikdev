@@ -29,6 +29,7 @@ jobs:
 
       - name: Generate GitHub Profile 3D Contrib
         uses: yoshi389111/github-profile-3d-contrib@latest
+        continue-on-error: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
@@ -36,10 +37,10 @@ jobs:
       - name: Copy 3D Contrib SVGs to dist
         run: |
           mkdir -p dist
-          cp -r profile-3d-contrib/* dist/
+          if [ -d "profile-3d-contrib" ]; then cp -r profile-3d-contrib/* dist/; fi
 
       - name: Push all generated SVGs to output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+        uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
