@@ -1,17 +1,47 @@
-<!-- Unity 6 Editor Top Bar (Klik untuk Play di Itch.io) -->
+<!-- Animated Unity 6 Scene Viewport Banner (Klik untuk Play di Itch.io) -->
 <div align="center">
   <a href="https://kholik.itch.io/">
-    <img src="./assets/unity-header.svg" alt="Unity 6 Editor Bar - Click to Play" width="100%" />
+    <img src="./assets/unity-header.svg" alt="Unity 6 Editor - Kholik Maulana" width="100%" />
   </a>
 </div>
 
-<br/>
+<div align="center">
+  <a href="https://kholik.my.id">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=38BDF8¢er=true&vCenter=true&width=650&lines=Unity+6+Game+Developer+(URP+%2F+C%23);3D+Generalist+%26+Procedural+IK+Animation;Building+Physics-Driven+%26+Horror+Experiences;Welcome+to+My+Editor+Workspace!" alt="Typing SVG" />
+  </a>
+</div>
+
+<p align="center">
+  <a href="https://kholik.itch.io/"><img src="https://img.shields.io/badge/▶_PLAY_MY_GAMES-ITCH.IO-2563EB?style=for-the-badge&logo=itch.io&logoColor=white" alt="Itch.io" /></a>
+  <a href="https://kholik.my.id"><img src="https://img.shields.io/badge/PORTFOLIO-KHOLIK.MY.ID-1E1E1E?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" /></a>
+  <a href="https://instagram.com/kholikdev"><img src="https://img.shields.io/badge/INSTAGRAM-@KHOLIKDEV-1E1E1E?style=for-the-badge&logo=instagram&logoColor=38BDF8" alt="Instagram" /></a>
+  <a href="mailto:flasgold3@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT_ME-1E1E1E?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=kholikdev&label=SCENE+VIEWS&color=2563EB&style=for-the-badge" alt="Profile Views" />
+</p>
+
+---
+
+### `Inspector` — `KholikMaulana.cs`
 
 ```csharp
-// Inspector > KholikMaulana.cs
-public class KholikMaulana : GameDeveloper
+using UnityEngine;
+
+namespace KholikDev.Portfolio
 {
-    public string Role = "Unity 3D Game Developer";
-    public string Campus = "Informatika — ITSNU Pekalongan";
-    public string[] Focus = { "Horror Mechanics", "Player Interactivity", "3D Modeling & Animation" };
+    public class KholikMaulana : MonoBehaviour
+    {
+        [Header("Developer Identity")]
+        public string Role = "Independent Unity 3D Game Developer";
+        public string Campus = "Teknik Informatika — ITSNU Pekalongan";
+        public string Engine = "Unity 6 (URP) | C#";
+
+        [Header("Core Specialties")]
+        public string[] Focus = {
+            "Survival Horror & Anomaly Mechanics",
+            "Physics-Driven Gameplay & Procedural IK",
+            "3D Low-Poly Modeling, Sculpting & Rigging"
+        };
+
+        void Update() => BuildGamesAndShipIt();
+    }
 }
