@@ -53,71 +53,6 @@ Mahasiswa Teknik Informatika di **ITSNU Pekalongan** yang berfokus pada pengemba
 
 ---
 
-### `Game View` — Playable Mini-Games (Langsung di README!)
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>🕹️ Mini-Game 1: Room 03 Inspection (Horror Demo)</b>
-      <br/><br/>
-      <details>
-        <summary><b>▶ [PLAY] Jam 02:14 WIB — Suara aneh di kamar kos...</b></summary>
-        <br/>
-        <blockquote>
-          Lampu URP berkedip. Di depanmu ada <b>Lemari Kayu</b> yang terbuka sedikit, <b>PC</b> yang menyala sendiri, dan <b>Pintu Kamar</b>.
-        </blockquote>
-        <details>
-          <summary>🔦 Cek Lemari Kayu</summary>
-          <blockquote>
-            Pintu lemari menutup sendiri dengan magnet! Kamu menemukan sticky note: <i>"Star repo ini kalau mau selamat."</i>
-            <br/><b>🏆 ENDING 1/3: Curious Inspector</b>
-          </blockquote>
-        </details>
-        <details>
-          <summary>💻 Cek Layar PC</summary>
-          <blockquote>
-            Unity 6 terbuka dengan <code>99+ NullReferenceException</code>. Tiba-tiba muncul portal menuju game aslinya...
-            <br/><b>🏆 ENDING 2/3: True Developer</b> — <a href="https://kholik.itch.io/">Mainkan di Itch.io ↗</a>
-          </blockquote>
-        </details>
-        <details>
-          <summary>🚪 Langsung Keluar Kamar</summary>
-          <blockquote>
-            Lorong kos ternyata looping tak berujung (Anomaly #08). Kamu balik lagi ke depan PC.
-            <br/><b>🏆 ENDING 3/3: Infinite Loop</b>
-          </blockquote>
-        </details>
-      </details>
-    </td>
-    <td width="50%" valign="top">
-      <b>🐛 Mini-Game 2: Unity C# Bug Squasher</b>
-      <br/><br/>
-      <details>
-        <summary><b>▶ [PLAY] Fix <code>NullReferenceException</code> ini!</b></summary>
-        <br/>
-        <pre><code>Rigidbody rb;
-void Update() {
-    rb.AddForce(Vector3.up * 5f); // CRASH!
-}</code></pre>
-        <details>
-          <summary>A. Hapus script-nya saja</summary>
-          <blockquote>❌ Player melayang ke dimensi lain. Build gagal!</blockquote>
-        </details>
-        <details>
-          <summary>B. Tambah <code>rb = GetComponent<Rigidbody>();</code> di <code>Awake()</code></summary>
-          <blockquote>✅ <b>COMPILED! 0 Errors, 0 Warnings!</b><br/>🏆 <b>ACHIEVEMENT UNLOCKED: Unity Debugger</b></blockquote>
-        </details>
-        <details>
-          <summary>C. Restart Unity Editor 3 kali</summary>
-          <blockquote>⚠️ Valid di dunia nyata, tapi bug-nya masih ada.</blockquote>
-        </details>
-      </details>
-    </td>
-  </tr>
-</table>
-
----
-
 ### `Hierarchy` — Featured Projects
 
 | Scene / Project | Engine & Stack | Highlights | Build & Status |
@@ -176,7 +111,7 @@ void Update() {
 
 <div align="center">
   <a href="https://github.com/kholikdev">
-    <img src="https://github-profile-trophy.vercel.app/?username=kholikdev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6" alt="GitHub Trophies" />
+    <img src="https://github-trophies.devomb.com/?username=kholikdev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6" alt="GitHub Trophies" />
   </a>
 </div>
 
@@ -206,7 +141,7 @@ void Update() {
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kholikdev&bg_color=18181B&color=A1A1AA&line=38BDF8&point=2563EB&area=true&area_color=2563EB&hide_border=false&custom_title=Unity%20Profiler%20—%20Commit%20Activity" alt="Commit Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kholikdev&bg_color=18181B&color=A1A1AA&line=38BDF8&point=2563EB&area=true&area_color=2563EB&hide_border=false&custom_title=Unity%20Profiler%20-%20Commit%20Activity" alt="Commit Activity Graph" />
 </div>
 
 <br/>
